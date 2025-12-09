@@ -1,0 +1,46 @@
+/* style.css */
+
+/* Reset et mise en page de base */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2; /* Fond légèrement gris clair */
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Conteneur principal du jeu (Score + Canvas) */
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Style du Canvas (la grille de jeu) */
+canvas {
+  border: 1px solid #ccc; /* Bordure plus douce */
+  background-color: #f7f7f7; /* Fond du jeu blanc cassé */
+  border-radius: 5px;
+}
+
+/* Style de l'affichage du score */
+.score-display {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 10px;
+  padding: 5px 15px;
+  background-color: #eee;
+  border-radius: 5px;
+  min-width: 100px;
+  text-align: center;
+}
